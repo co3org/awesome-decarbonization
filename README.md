@@ -46,6 +46,7 @@ Decarbonizing the global economy by mid-century is the defining engineering and 
 - [US EEIO](https://github.com/USEPA/USEEIO) – Environmentally-Extended Input-Output models.
 - [Exiobase](https://github.com/exiobase/exiobase3) – Multi-regional environmentally extended supply-use tables.
 - [emissions.dev](https://emissions.dev) – REST API for CO2e from freight, travel, hotels, electricity & fuel (DEFRA, GLEC factors).
+- [Sootcase](https://sootcase.org) – Free freight CO2e calculator for road, rail, sea, air and inland waterway (GLEC Framework v3.3, ISO 14083), with an API, an MCP server and [16 free lessons on the GLEC Framework](https://sootcase.org/learn). Source-available ([PolyForm Noncommercial](https://github.com/majidkabir/Sootcase)).
 
 ## Industrial Decarbonization
 
