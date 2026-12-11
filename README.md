@@ -105,6 +105,7 @@ Decarbonizing the global economy by mid-century is the defining engineering and 
 - [Energy Dashboard (Home Assistant)](https://github.com/home-assistant/core) – Powerful open-source energy dashboards.
 - [OpenEnergy Dashboard](https://github.com/openenergydashboard/oad) – University-focused energy dashboard.
 - [Grafana + InfluxDB](https://github.com/grafana/grafana) – Industry-standard time-series visualization.
+- [NIA Env Dashboard](https://github.com/gmltks4240/nia-env-dashboard) – Monthly greenhouse gas and energy inventory dashboard for public sector organizations, with year-end projection against reduction targets.
 
 ## Reports & Analyses
 
