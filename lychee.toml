@@ -1,0 +1,15 @@
+# Link check settings for the README.
+# Some publishers block automated requests from CI runners and answer 403,
+# reset the connection, or fail the TLS handshake even though the page is live
+# in a normal browser. Those hosts are excluded so the check only reports real
+# broken links. Re-check excluded links by hand from time to time.
+exclude = [
+  '^https://www\.ipcc\.ch/',
+  '^https://www\.irena\.org/',
+  '^https://www\.bnef\.com/',
+  '^https://www\.mckinsey\.com/',
+  '^https://www\.iea\.org/',
+]
+
+max_retries = 3
+timeout = 30
