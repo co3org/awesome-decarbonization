@@ -8,6 +8,7 @@ exclude = [
   '^https://www\.irena\.org/',
   '^https://www\.bnef\.com/',
   '^https://www\.mckinsey\.com/',
+  '^https://www\.iea\.org/',
 ]
 
 max_retries = 3
