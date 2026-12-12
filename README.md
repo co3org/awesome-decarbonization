@@ -27,60 +27,48 @@ Decarbonizing the global economy by mid-century is the defining engineering and 
 - [OSeMOSYS](https://github.com/OSeMOSYS/OSeMOSYS) – Open Source Energy Modelling System for long-term energy planning.
 - [PyPSA](https://github.com/PyPSA/PyPSA) – Python toolbox for simulating and optimizing modern power systems.
 - [Calliope](https://github.com/calliope-project/calliope) – Flexible framework for energy system modeling.
-- [GenX](https://github.com/GenX-Project/GenX) – Electricity system capacity expansion model with high renewable penetration.
-- [NEMO](https://github.com/SEI-ESS/NEMO) – Next Energy Modeling system for Optimization.
+- [GenX](https://github.com/GenXProject/GenX.jl) – Electricity system capacity expansion model with high renewable penetration.
+- [NEMO](https://github.com/sei-international/NemoMod.jl) – Next Energy Modeling system for Optimization.
 - [Switch](https://github.com/switch-model/switch) – Power system planning model focused on renewables, storage, and transmission.
-- [GENeSYS-MOD](https://github.com/GenESYS-MOD/genesis-mod) – Open multi-sector energy system model.
-- [TEMOA](https://github.com/temoa-project/temoa) – Tools for Energy Model Optimization and Analysis.
-- [Balmorel](https://github.com/Balmorel-collab/Balmorel) – Partial equilibrium model for electricity and heat systems.
+- [GENeSYS-MOD](https://github.com/GENeSYS-MOD/GENeSYSMOD.jl) – Open multi-sector energy system model.
+- [TEMOA](https://github.com/TemoaProject/temoa) – Tools for Energy Model Optimization and Analysis.
+- [Balmorel](https://github.com/balmorelcommunity/Balmorel) – Partial equilibrium model for electricity and heat systems.
 - [oemof](https://github.com/oemof/oemof) – Open Energy Modelling Framework (Python).
 
 ## Carbon Accounting & LCA
 
 - [openLCA](https://github.com/GreenDelta/olca-app) – Full-featured life cycle assessment software.
 - [Brightway2](https://github.com/brightway-lca/brightway2) – Advanced LCA framework in Python.
-- [EC3](https://github.com/buildingtransparency/ec3) – Embodied Carbon in Construction Calculator.
-- [CMLCA](https://github.com/leidenuniv/CMLCA) – Legacy but still used LCA software.
-- [pyLCA](https://github.com/USEPA/pyLCA) – Python library for LCA calculations.
+- [EC3](https://www.buildingtransparency.org/tools/ec3/) – Embodied Carbon in Construction Calculator.
+- [CMLCA](https://sites.google.com/vu.nl/cmlca/getting-cmlca) – Legacy but still used LCA software.
 - [Activity Browser](https://github.com/LCA-ActivityBrowser/activity-browser) – GUI for Brightway2.
 - [US EEIO](https://github.com/USEPA/USEEIO) – Environmentally-Extended Input-Output models.
-- [Exiobase](https://github.com/exiobase/exiobase3) – Multi-regional environmentally extended supply-use tables.
+- [Exiobase](https://www.exiobase.eu/) – Multi-regional environmentally extended supply-use tables.
 - [emissions.dev](https://emissions.dev) – REST API for CO2e from freight, travel, hotels, electricity & fuel (DEFRA, GLEC factors).
 - [Sootcase](https://sootcase.org) – Free freight CO2e calculator for road, rail, sea, air and inland waterway (GLEC Framework v3.3, ISO 14083), with an API, an MCP server and [16 free lessons on the GLEC Framework](https://sootcase.org/learn). Source-available ([PolyForm Noncommercial](https://github.com/majidkabir/Sootcase)).
 
 ## Industrial Decarbonization
 
-- [Pyrolysis Models (Pyrokinetics)](https://github.com/IEAGHG/pyrokinetics) – Tools for biomass and waste pyrolysis.
-- [Hydrogen Tools (HyPAT)](https://github.com/HyPAT/HyPAT) – Hydrogen Production Allocation Tool.
-- [Cement Decarbonization Models](https://github.com/IEA-ETSAP/TIMES-Cement) – TIMES-based cement sector models.
-- [Steel Decarbonization Model](https://github.com/IEAGHG/Steel-Model) – Global steel sector decarbonization pathways.
-- [ChemDecarb](https://github.com/IEAGHG/Chemicals-Model) – Chemical industry decarbonization modeling.
-- [Industrial Energy Toolbox](https://github.com/IEA-ETSAP/Industrial-Toolbox) – Industrial process models for ETSAP-TIMES.
+- [TIMES](https://github.com/etsap-TIMES/TIMES_model) – The Integrated MARKAL-EFOM System (TIMES), the bottom-up energy system model generator developed by IEA-ETSAP.
 
 ## Electrification & Demand-Side Flexibility
 
 - [FlexMeasures](https://github.com/SeitaBV/flexmeasures) – Open platform for energy flexibility.
-- [OpenLEGO](https://github.com/OpenLEGO/OpenLEGO) – Grid-aware EV charging and flexibility modeling.
 - [OpenSTEF](https://github.com/OpenSTEF/openstef) – Short-term energy forecasting for flexibility markets.
 - [FLEXIBILITY (GridLab)](https://github.com/gridlab-d/gridlab-d) – Advanced distribution system simulator with DR.
-- [EVLAB](https://github.com/EVLab-LBNL/EVLab) – Electric vehicle charging and grid impact tools.
 
 ## Carbon Dioxide Removal (CDR)
 
 - [CDR Database (CarbonPlan)](https://github.com/carbonplan/cdr-database) – Open dataset of CDR projects.
-- [OpenCDR](https://github.com/open-cdr/open-cdr) – Community tools for CDR monitoring and verification.
-- [Pycdr](https://github.com/negative-carbon/pycdr) – Python library for CDR pathway modeling.
-- [DACCS Models](https://github.com/IEAGHG/DACCS-Models) – Direct Air Capture cost and energy models.
-- [Ocean Alkalinity Tools](https://github.com/PlanetaryTech/ocean-alkalinity) – Ocean CDR modeling suite.
+- [Planetary MRV](https://github.com/Planetary-Technologies/MRV) – Planetary Technologies' monitoring, reporting and verification (MRV) protocol for ocean alkalinity enhancement.
 
 ## Climate Data, Emissions Inventories & Satellite Monitoring
 
 - [Our World in Data – CO₂ and GHG](https://github.com/owid/co2-data) – Comprehensive emissions dataset.
 - [Climate TRACE](https://github.com/ClimateTRACE) – Asset-level emissions from satellite + AI.
-- [EDGAR](https://github.com/EU-ScienceHub/EDGAR) – Emissions Database for Global Atmospheric Research.
-- [Carbon Monitor](https://github.com/carbonmonitor) – Near-real-time global CO₂ emissions.
-- [OpenNGI](https://github.com/microsoft/open-ngi) – Satellite-based methane detection.
-- [GOSAT Tools](https://github.com/NIES-GOSAT/GOSAT-tools) – Greenhouse gas satellite data processing.
+- [EDGAR](https://edgar.jrc.ec.europa.eu/) – Emissions Database for Global Atmospheric Research.
+- [Carbon Monitor](https://carbonmonitor.org/) – Near-real-time global CO₂ emissions.
+- [GOSAT](https://www.gosat.nies.go.jp/en/) – Greenhouse Gases Observing Satellite project site from NIES (National Institute for Environmental Studies, Japan).
 
 ## Open Hardware for Clean Energy & Monitoring
 
@@ -92,18 +80,18 @@ Decarbonizing the global economy by mid-century is the defining engineering and 
 
 ## Policy, Finance & Macroeconomic Modeling
 
-- [E3ME-FTT](https://github.com/E3ME-FTT) – Macro-econometric model with technology diffusion.
+- [E3ME-FTT](https://www.e3me.com/) – Macro-econometric model with technology diffusion.
 - [OpenSource Macroeconomics](https://github.com/OpenSourceMacro) – Collection of open macro models.
-- [IMF Climate Policy Models](https://github.com/IMF-Climate) – Open tools for carbon pricing and fiscal policy.
+- [CPAT (IMF-World Bank Climate Policy Assessment Tool)](https://github.com/cpmodel/cpat_public) – Open tools for assessing the economic, environmental, fiscal and social impacts of carbon pricing and other climate policies.
 - [Climate Policy Database](https://github.com/climatepolicydata) – Open database of global climate laws and policies.
 - [EU CBAM default values](https://github.com/vedacta/cbam-default-values) – Official EU CBAM default emission values for 121 countries and every CN code, with benchmarks, as JSON and CSV (CC BY 4.0).
 
 ## Visualization & Dashboard Tools
 
 - [Electricity Maps (open-source core)](https://github.com/electricitymaps/electricitymaps-contrib) – Real-time carbon intensity visualization.
-- [Carbon Interface](https://github.com/carbon-interface) – API + dashboard for carbon-aware computing.
+- [Carbon Interface](https://www.carboninterface.com/) – API + dashboard for carbon-aware computing.
 - [Energy Dashboard (Home Assistant)](https://github.com/home-assistant/core) – Powerful open-source energy dashboards.
-- [OpenEnergy Dashboard](https://github.com/openenergydashboard/oad) – University-focused energy dashboard.
+- [OpenEnergy Dashboard](https://github.com/OpenEnergyDashboard/OED) – University-focused energy dashboard.
 - [Grafana + InfluxDB](https://github.com/grafana/grafana) – Industry-standard time-series visualization.
 - [NIA Env Dashboard](https://github.com/gmltks4240/nia-env-dashboard) – Monthly greenhouse gas and energy inventory dashboard for public sector organizations, with year-end projection against reduction targets.
 
@@ -111,7 +99,7 @@ Decarbonizing the global economy by mid-century is the defining engineering and 
 
 - [IEA Net Zero by 2050](https://www.iea.org/reports/net-zero-by-2050) – Comprehensive study on transitioning to a net-zero energy system by 2050.
 - [IEA Policy Toolbox for Industrial Decarbonisation](https://www.iea.org/reports/policy-toolbox-for-industrial-decarbonisation) – Repository of policy instruments for industrial decarbonization strategies.
-- [IEA World Energy Outlook 2025 Free Dataset](https://www.iea.org/data-and-statistics/data-product/world-energy-outlook-2025-free-dataset) – Free dataset with macro drivers and techno-economic inputs for energy scenarios.
+- [IEA World Energy Outlook 2026 Free Dataset](https://www.iea.org/data-and-statistics/data-product/world-energy-outlook-2026-free-dataset-2) – Free dataset with macro drivers and techno-economic inputs for energy scenarios.
 - [IEA Tracking Clean Energy Progress 2023](https://www.iea.org/reports/tracking-clean-energy-progress-2023) – Annual assessment of clean energy technology deployment and milestones.
 - [IEA Advancing Decarbonisation through Clean Electricity Procurement](https://www.iea.org/reports/advancing-decarbonisation-through-clean-electricity-procurement) – Strategies for corporate clean electricity goals to accelerate transitions.
 - [IRENA Capturing Carbon](https://www.irena.org/Technical-Papers/Capturing-Carbon) – Status and potential of CCS, CCU, and CDR technologies alongside renewables.
@@ -143,13 +131,13 @@ Decarbonizing the global economy by mid-century is the defining engineering and 
 ## Carbon Offsetting Resources
 Resources to understand, evaluate, critique, and implement high-integrity carbon offsetting (including voluntary carbon markets, standards, registries, and rating agencies).
 
-- [Voluntary Registry Standards Comparison](https://carbonplan.org/offsets/guide) – CarbonPlan’s detailed side-by-side comparison of the four major registries (ACR, CAR, Gold Standard, Verra).
+- [OffsetsDB (CarbonPlan)](https://carbonplan.org/research/offsets-db) – CarbonPlan’s database of offset projects and credits issued by seven of the largest offset registries.
 - [Oxford Principles for Net Zero Aligned Carbon Offsetting (2020 + 2024 update)](https://www.smithschool.ox.ac.uk/research/oxford-offsetting-principles) – Foundational framework for credible corporate offsetting and transition to insets.
 - [VCMI Claims Code of Practice](https://vcmintegrity.org/) – Guidance on credible carbon-credit use claims (including “Carbon Neutral”, “Net Zero”, etc.).
 - [ICVCM Core Carbon Principles](https://icvcm.org/core-carbon-principles/) – 10 governance & quality criteria for high-integrity carbon credits.
 - [Carbon Credit Quality Initiative (CCQI) Scorecard](https://carboncreditquality.org/) – Open-source methodology and scores for 30+ project types (BeZero, Calyx, CarbonPlan, Sylvera, WWF).
 - [MSCI Carbon Markets (formerly Trove Research)](https://www.msci.com/our-solutions/carbon-markets) – Research and data platform on carbon credit supply, demand, pricing, and quality trends.
-- [Berkeley Carbon Trading Project](https://gspp.berkeley.edu/research/berkeley-carbon-trading-project) – Real-time ratings of credit vintages and project types.
+- [Berkeley Carbon Trading Project: Voluntary Registry Offsets Database](https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database) – Database of voluntary carbon offset projects and credits from the major registries.
 - [Verra Registry Dashboard](https://registry.verra.org/) – Public registry for VCS projects and issuances.
 - [Gold Standard Registry](https://registry.goldstandard.org/) – Public registry with impact reporting.
 - [American Carbon Registry](https://americancarbonregistry.org/) – Public project database and registry.
@@ -164,9 +152,8 @@ Insetting focuses on reducing or removing emissions within a company’s own val
 
 - [Carbon3 Insetting Framework](https://www.carbon3.net/) – Market and platform for supply chains to actively address Scope 3 through inset credits as financial instrument.
 - [International Platform for Insetting](https://www.insettingplatform.com/) – Global community defining standards and best practices for insetting.
-- [Insetting Definition & Framework (2023)](https://www.insettingplatform.com/resources/insetting-framework) – Official framework document with principles and examples.
+- [IPI Practical Guide to Insetting](https://www.insettingplatform.com/insetting-guide/) – IPI's step-by-step guide to insetting for companies, with recommendations from practitioners.
 - [Value Change Initiative Guidance (2024)](https://valuechangeinitiative.com/) – Scope 3 intervention guidance that distinguishes insetting from offsetting.
-- [Ecosphere+ Insetting Projects](https://ecosphere.plus/) – Landscape-level insetting for agricultural commodities.
 - [Gold Standard Value Chain Interventions](https://www.goldstandard.org/publications/scope-3-value-chain-interventions-guidance) – Methodology for claiming Scope 3 reductions via insetting.
 - [Regen10](https://regen10.org/) – Coalition working on outcomes-based regenerative agriculture frameworks that enable insetting claims.
 
@@ -174,32 +161,31 @@ Insetting focuses on reducing or removing emissions within a company’s own val
 Core guides, protocols, calculators, and tools to understand, measure, report, and reduce Scope 1 (direct), Scope 2 (energy-related), and especially Scope 3 (value-chain) emissions.
 - [GHG Protocol – The global standard](https://ghgprotocol.org/)  
   All official standards and guidance documents (Corporate Standard, Scope 2 Guidance, Scope 3 Standard, Scope 3 Calculation Guidance, etc.).
-- [GHG Protocol Scope 3 Evaluator (free online tool)](https://ghgprotocol.org/scope-3-calculation-guidance-0)  
+- [GHG Protocol Scope 3 Evaluator (free online tool)](https://ghgprotocol.org/scope-3-evaluator)  
   Free web tool to quickly screen and estimate Scope 3 emissions.
 - [Scope 3 Guidance & Technical Guidance (2023 updates)](https://ghgprotocol.org/standards/scope-3-standard)  
   Latest detailed calculation methods for all 15 Scope 3 categories.
-- [SBTi Scope 3 Target Setting Tool & Criteria (v5.2, 2024)](https://sciencebasedtargets.org/resources/files/Scope-3-Target-Setting-Tool.xlsx)  
+- [SBTi Target Setting Tool (includes a Scope 3 tool)](https://sciencebasedtargets.org/resources/files/SBTi-target-setting-tool.xlsx)  
   Official Excel tool + rules for setting science-based Scope 3 targets.
 - [CDP Climate Change Questionnaire & Guidance](https://www.cdp.net/en/guidance/guidance-for-companies)  
   Annual reporting framework used by 20,000+ companies; includes detailed Scope 1–3 questions and scoring methodology.
 - [Value Change Guidance (Scope 3 interventions, 2024)](https://valuechangeinitiative.com/)  
   Practical framework distinguishing abatement, insetting, offsetting, and neutralisation in Scope 3.
-- [IEA Emissions Factors Database (2024)](https://www.iea.org/data-and-statistics/data-tools/emission-factors)  
+- [IEA Emissions Factors 2025](https://www.iea.org/data-and-statistics/data-product/emissions-factors-2025)  
   Free, up-to-date Scope 2 (electricity) and some Scope 3 emission factors by country/region.
 - [Exiobase / Spend-based Scope 3 factors](https://www.exiobase.eu/)  
   Widely used environmentally extended input-output database for quick spend-based Scope 3 screening.
-- [U.S. EPA Supply Chain GHG Emission Factors Hub (2024)](https://www.epa.gov/climateleadership/supply-chain-greenhouse-gas-emission-factors-hub)  
+- [U.S. EPA Supply Chain Greenhouse Gas Emission Factors](https://cfpub.epa.gov/si/si_public_record_Report.cfm?dirEntryId=349324)  
   Free U.S.-focused factors for spend-based and average-data methods.
-- [Defra / UK Government GHG Conversion Factors (2024)](https://www.gov.uk/government/collections/government-ghg-conversion-factors-for-company-reporting)  
+- [Defra / UK Government GHG Conversion Factors](https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting)  
   Annual UK factors; widely used globally for Scope 3 categories.
 - [Flight emissions calculator](https://zerocarbondrive.com/flight-emissions-calculator/)  
   Worked passenger-distance example using the UK 2026 factors, with separate results for including or excluding aviation radiative forcing.
-- [WRI / Quantis Scope 3 Evaluator Tool (alternative free tool)](https://quantis.com/scope3evaluator)
 - [PCAFF – Global GHG Accounting Standard for Financial Institutions (2024)](https://carbonaccountingfinancials.com/)  
   Standard for financed emissions (Scope 3 category 15 – Investments).
 - [TCFD / ISSB Climate-Related Disclosures (IFRS S2)](https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/)  
   Mandatory Scope 1, 2, and (where material) Scope 3 disclosure requirements starting 2024–2025 in many jurisdictions.
-- [Exponential Roadmap Initiative – 1.5°C Supply Chain Leaders](https://exponentialroadmap.org/supply-chain-report/)  
+- [Exponential Roadmap Initiative – 1.5°C Supply Chain Leaders](https://exponentialroadmap.org/supply-chain-leaders/)  
   Practical playbooks for engaging suppliers and reducing Scope 3 emissions exponentially.
 - [Scope 3 Challenge](https://github.com/co3org/Scope3-Challenge) – Deep-dive knowledge base on Scope 3 emissions: accounting methods, complexity, regulatory standards, industry benchmarks (1,391 companies), and market infrastructure for supply-chain decarbonisation.
 
