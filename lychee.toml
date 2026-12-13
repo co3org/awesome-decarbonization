@@ -9,7 +9,11 @@ exclude = [
   '^https://www\.bnef\.com/',
   '^https://www\.mckinsey\.com/',
   '^https://www\.iea\.org/',
+  '^https://www\.unep\.org/',
+  '^https://wedocs\.unep\.org/',
+  '^https://exponentialroadmap\.org/',
+  '^https://edgar\.jrc\.ec\.europa\.eu/',
 ]
 
 max_retries = 3
-timeout = 30
+timeout = 60
