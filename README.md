@@ -94,6 +94,7 @@ Decarbonizing the global economy by mid-century is the defining engineering and 
 - [OpenEnergy Dashboard](https://github.com/OpenEnergyDashboard/OED) – University-focused energy dashboard.
 - [Grafana + InfluxDB](https://github.com/grafana/grafana) – Industry-standard time-series visualization.
 - [NIA Env Dashboard](https://github.com/gmltks4240/nia-env-dashboard) – Monthly greenhouse gas and energy inventory dashboard for public sector organizations, with year-end projection against reduction targets.
+- [Open Energy Data](https://open-energy-data.com/) – Free dashboards for European electricity markets: day-ahead prices for about 50 bidding zones, generation by technology, renewable shares, cross-border flows and balancing prices, with Excel download.
 
 ## Reports & Analyses
 
