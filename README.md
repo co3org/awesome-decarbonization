@@ -34,6 +34,7 @@ Decarbonizing the global economy by mid-century is the defining engineering and 
 - [TEMOA](https://github.com/TemoaProject/temoa) – Tools for Energy Model Optimization and Analysis.
 - [Balmorel](https://github.com/balmorelcommunity/Balmorel) – Partial equilibrium model for electricity and heat systems.
 - [oemof](https://github.com/oemof/oemof) – Open Energy Modelling Framework (Python).
+- [OpenFlux](https://github.com/d1ff1cult0/OpenFlux) – AC power flow and N-1 contingency analysis in the browser, in Python and on the command line, with 38 test networks, guides and European electricity data.
 
 ## Carbon Accounting & LCA
 
