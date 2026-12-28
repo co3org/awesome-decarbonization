@@ -96,6 +96,7 @@ Decarbonizing the global economy by mid-century is the defining engineering and 
 - [Grafana + InfluxDB](https://github.com/grafana/grafana) – Industry-standard time-series visualization.
 - [NIA Env Dashboard](https://github.com/gmltks4240/nia-env-dashboard) – Monthly greenhouse gas and energy inventory dashboard for public sector organizations, with year-end projection against reduction targets.
 - [Open Energy Data](https://open-energy-data.com/) – Free dashboards for European electricity markets: day-ahead prices for about 50 bidding zones, generation by technology, renewable shares, cross-border flows and balancing prices, with Excel download.
+- [Finland Fast Chargers With No Free Point](https://cporoi.com/tools/full-fast-chargers) – Free dashboard showing how many hours a week each public fast-charging site in Finland had no free charge point, measured every 5 minutes from Fintraffic's open AFIR status data, with the results as an open JSON file (CC BY 4.0).
 
 ## Reports & Analyses
 
